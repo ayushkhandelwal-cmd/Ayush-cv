@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ayush Khandelwal — Growth & Influencer Marketing Leader</title>
+<meta name="description" content="Portfolio of Ayush Khandelwal — Growth Manager at Sunstone (Alta & Mirai). 7+ years in influencer & growth marketing across tech, beauty, gaming and education brands." />
+<meta name="theme-color" content="#0D1E56" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-900:#060e2c;
+    --navy-800:#0a1640;
+    --navy-700:#0d1e56;
+    --navy-600:#15296e;
+    --ink:#eef2ff;
+    --muted:#97a6cf;
+    --muted-2:#6f7fab;
+    --accent:#c6f24e;       /* electric lime */
+    --accent-d:#a6d92f;
+    --blue:#5b8cff;         /* secondary glow */
+    --card:rgba(255,255,255,.045);
+    --card-brd:rgba(255,255,255,.09);
+    --radius:18px;
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Manrope",system-ui,sans-serif;
+    background:var(--navy-900);
+    color:var(--ink);
+    line-height:1.6;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  /* atmospheric background */
+  .bg-fx{position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(900px 600px at 78% -5%, rgba(91,140,255,.22), transparent 60%),
+      radial-gradient(700px 520px at 8% 12%, rgba(198,242,78,.10), transparent 55%),
+      radial-gradient(1000px 800px at 50% 120%, rgba(13,30,86,.9), transparent 60%),
+      linear-gradient(180deg,var(--navy-900),#05091f);
+  }
+  .bg-grid{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+    background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:64px 64px;
+    -webkit-mask-image:radial-gradient(circle at 50% 30%,#000 0,transparent 78%);
+            mask-image:radial-gradient(circle at 50% 30%,#000 0,transparent 78%);
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;position:relative;z-index:2}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:"JetBrains Mono",monospace}
+  .accent{color:var(--accent)}
+
+  /* NAV */
+  header.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+  header.nav .bar{display:flex;align-items:center;justify-content:space-between;
+    max-width:var(--maxw);margin:0 auto;padding:16px 24px}
+  header.nav.scrolled{background:rgba(6,14,44,.78);backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--card-brd)}
+  .brandmark{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em}
+  .logo-badge{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+    background:var(--accent);color:#08122f;font-family:"Bricolage Grotesque";font-weight:800;font-size:17px;
+    box-shadow:0 6px 22px rgba(198,242,78,.35)}
+  .navlinks{display:flex;gap:30px;align-items:center}
+  .navlinks a{font-size:14px;color:var(--muted);transition:.2s;font-weight:500}
+  .navlinks a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;border-radius:999px;
+    padding:11px 20px;font-size:14px;transition:.22s;border:1px solid transparent;cursor:pointer}
+  .btn-accent{background:var(--accent);color:#08122f;box-shadow:0 8px 26px rgba(198,242,78,.28)}
+  .btn-accent:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(198,242,78,.42)}
+  .btn-ghost{border-color:var(--card-brd);color:var(--ink);background:var(--card)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+  .navtoggle{display:none;background:none;border:0;color:var(--ink);font-size:24px;cursor:pointer}
+
+  /* HERO */
+  .hero{padding:160px 0 90px;position:relative}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--accent);border:1px solid rgba(198,242,78,.32);
+    padding:7px 14px;border-radius:999px;background:rgba(198,242,78,.06)}
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+  h1.title{font-family:"Bricolage Grotesque";font-weight:800;line-height:.98;
+    font-size:clamp(44px,8.2vw,98px);letter-spacing:-.02em;margin:22px 0 14px}
+  h1.title .grad{background:linear-gradient(110deg,#fff 10%,var(--accent) 90%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .role{font-size:clamp(18px,2.4vw,25px);color:var(--ink);font-weight:600}
+  .role b{color:var(--accent)}
+  .lede{max-width:620px;color:var(--muted);font-size:17px;margin:20px 0 30px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;color:var(--muted-2);font-size:13.5px}
+  .hero-meta span{display:inline-flex;align-items:center;gap:8px}
+  .hero-meta svg{width:15px;height:15px;stroke:var(--accent);fill:none;stroke-width:1.7}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.07s}.d2{transition-delay:.14s}.d3{transition-delay:.21s}
+  .d4{transition-delay:.28s}.d5{transition-delay:.35s}
+
+  /* STATS */
+  .stats{border-top:1px solid var(--card-brd);border-bottom:1px solid var(--card-brd);
+    background:rgba(255,255,255,.02);margin-top:30px}
+  .stats .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .stat{padding:34px 22px;text-align:center;border-right:1px solid var(--card-brd)}
+  .stat:last-child{border-right:0}
+  .stat .num{font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(30px,3.6vw,46px);
+    line-height:1;color:#fff;letter-spacing:-.02em}
+  .stat .num .accent{color:var(--accent)}
+  .stat .lbl{font-size:12.5px;color:var(--muted);margin-top:10px;letter-spacing:.02em}
+
+  /* SECTIONS */
+  section{padding:96px 0;position:relative}
+  .sec-head{margin-bottom:46px;max-width:760px}
+  .kicker{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--accent);
+    letter-spacing:.05em;margin-bottom:14px}
+  .kicker::before{content:"// "}
+  h2{font-family:"Bricolage Grotesque";font-weight:700;font-size:clamp(30px,4.4vw,46px);
+    letter-spacing:-.02em;line-height:1.04}
+  .sec-head p{color:var(--muted);margin-top:16px;font-size:16.5px}
+
+  /* ABOUT */
+  .about{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+  .about p{color:#cdd6f4;font-size:17px;margin-bottom:18px}
+  .about p b{color:#fff}
+  .about .accent{color:var(--accent);font-weight:600}
+  .factcard{background:var(--card);border:1px solid var(--card-brd);border-radius:var(--radius);
+    padding:26px;position:sticky;top:100px}
+  .factcard h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+  .factrow{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--card-brd);font-size:14.5px}
+  .factrow:last-child{border-bottom:0}
+  .factrow span:first-child{color:var(--muted)}
+  .factrow span:last-child{font-weight:600;text-align:right}
+
+  /* SKILLS */
+  .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .skill{display:flex;gap:16px;align-items:flex-start;background:var(--card);
+    border:1px solid var(--card-brd);border-radius:14px;padding:20px 22px;transition:.25s}
+  .skill:hover{border-color:rgba(198,242,78,.4);transform:translateY(-3px);background:rgba(198,242,78,.05)}
+  .skill .ix{flex:0 0 auto;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;
+    background:rgba(198,242,78,.12);color:var(--accent);font-family:"JetBrains Mono";font-size:14px;font-weight:600}
+  .skill h5{font-size:16px;font-weight:600;margin-bottom:3px}
+  .skill p{font-size:13.5px;color:var(--muted)}
+
+  /* BRANDS */
+  .brand-cats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .bcat{background:var(--card);border:1px solid var(--card-brd);border-radius:var(--radius);padding:24px}
+  .bcat .ct{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;font-weight:600}
+  .pills{display:flex;flex-wrap:wrap;gap:9px}
+  .pill{font-size:14px;font-weight:600;padding:8px 15px;border-radius:999px;
+    background:rgba(255,255,255,.06);border:1px solid var(--card-brd);transition:.2s}
+  .pill:hover{background:var(--accent);color:#08122f;border-color:var(--accent);transform:translateY(-2px)}
+
+  /* TIMELINE */
+  .tl{position:relative;padding-left:0}
+  .job{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:30px 0;border-top:1px solid var(--card-brd)}
+  .job:first-child{border-top:0}
+  .job .when{font-family:"JetBrains Mono";font-size:13px;color:var(--accent)}
+  .job .co{font-family:"Bricolage Grotesque";font-weight:700;font-size:22px;margin-top:6px}
+  .job .loc{font-size:13px;color:var(--muted-2);margin-top:4px}
+  .promo{display:inline-block;margin-top:12px;font-size:12px;color:var(--accent);
+    background:rgba(198,242,78,.08);border:1px solid rgba(198,242,78,.3);padding:6px 11px;border-radius:8px;line-height:1.4}
+  .role-block{margin-bottom:24px}
+  .role-block:last-child{margin-bottom:0}
+  .role-block .rt{font-size:18px;font-weight:700;color:#fff}
+  .role-block .rt .sub{color:var(--accent)}
+  .role-block .rmeta{font-family:"JetBrains Mono";font-size:12.5px;color:var(--muted-2);margin:3px 0 12px}
+  ul.pts{list-style:none}
+  ul.pts li{position:relative;padding-left:22px;color:#c4cdf0;font-size:15px;margin-bottom:9px}
+  ul.pts li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:2px;
+    background:var(--accent);transform:rotate(45deg)}
+  ul.pts li b{color:#fff}
+
+  /* EDUCATION + LANGUAGES */
+  .two-col{display:grid;grid-template-columns:1.6fr 1fr;gap:30px;align-items:start}
+  .edu-item{background:var(--card);border:1px solid var(--card-brd);border-radius:14px;
+    padding:20px 22px;margin-bottom:14px;display:flex;justify-content:space-between;gap:16px;align-items:center;transition:.2s}
+  .edu-item:hover{border-color:rgba(198,242,78,.35)}
+  .edu-item h5{font-size:16.5px;font-weight:700}
+  .edu-item p{font-size:13.5px;color:var(--muted)}
+  .edu-item .yr{font-family:"JetBrains Mono";font-size:13px;color:var(--accent);flex:0 0 auto}
+  .lang-card{background:var(--card);border:1px solid var(--card-brd);border-radius:var(--radius);padding:26px}
+  .lang-card h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+  .lang{margin-bottom:16px}
+  .lang .top{display:flex;justify-content:space-between;font-size:14.5px;margin-bottom:7px}
+  .lang .bar{height:7px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+  .lang .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent-d),var(--accent));width:0;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+
+  /* CONTACT */
+  .contact{text-align:center;padding:110px 0}
+  .contact h2{font-size:clamp(34px,6vw,64px);margin-bottom:18px}
+  .contact h2 .grad{background:linear-gradient(110deg,#fff,var(--accent));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .contact p{color:var(--muted);max-width:520px;margin:0 auto 34px;font-size:17px}
+  .contact-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .ctile{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--card-brd);
+    padding:14px 22px;border-radius:14px;font-weight:600;transition:.22s}
+  .ctile:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-3px)}
+  .ctile svg{width:18px;height:18px;stroke:var(--accent);fill:none;stroke-width:1.8}
+
+  footer{border-top:1px solid var(--card-brd);padding:30px 0;text-align:center;color:var(--muted-2);font-size:13.5px}
+  footer .mono{color:var(--muted)}
+
+  /* BRAND MARQUEE */
+  .marquee-wrap{position:relative;z-index:2;margin:0 0 6px}
+  .marquee{overflow:hidden;padding:9px 0;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
+            mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+  .track{display:flex;gap:16px;width:max-content;will-change:transform;animation:mq-l 34s linear infinite}
+  .track.rev{animation:mq-r 40s linear infinite}
+  .marquee-wrap:hover .track{animation-play-state:paused}
+  @keyframes mq-l{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @keyframes mq-r{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+  .logo-chip{flex:0 0 auto;display:flex;align-items:center;gap:13px;padding:15px 24px;border-radius:14px;
+    background:var(--card);border:1px solid var(--card-brd);transition:.25s}
+  .logo-chip:hover{border-color:var(--accent);background:rgba(198,242,78,.06);transform:translateY(-3px)}
+  .logo-chip .mono-sq{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+    background:rgba(198,242,78,.12);color:var(--accent);font-family:"Bricolage Grotesque";font-weight:800;font-size:14px}
+  .logo-chip .nm{font-family:"Bricolage Grotesque";font-weight:700;font-size:19px;letter-spacing:-.01em;white-space:nowrap;color:#e3e9ff}
+
+  /* BUDGET CARDS */
+  .budget-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .bcard{background:var(--card);border:1px solid var(--card-brd);border-radius:16px;padding:28px 22px;text-align:center;transition:.25s}
+  .bcard:hover{transform:translateY(-3px)}
+  .bcard.lead{border-color:rgba(198,242,78,.45);background:rgba(198,242,78,.06)}
+  .bnum{font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(32px,4.4vw,48px);line-height:1;color:#fff;letter-spacing:-.02em}
+  .bcard.lead .bnum{color:var(--accent)}
+  .blbl{font-size:13px;color:var(--muted);margin-top:11px}
+
+  /* responsive */
+  @media(max-width:880px){
+    .navlinks{position:fixed;inset:0 0 auto 0;top:0;flex-direction:column;background:rgba(6,14,44,.97);
+      backdrop-filter:blur(16px);padding:90px 30px 30px;gap:20px;align-items:flex-start;
+      transform:translateY(-110%);transition:.35s;border-bottom:1px solid var(--card-brd)}
+    .navlinks.open{transform:none}
+    .navlinks a{font-size:18px}
+    .navtoggle{display:block;z-index:60}
+    .stats .grid{grid-template-columns:repeat(2,1fr)}
+    .stat{border-bottom:1px solid var(--card-brd)}
+    .stat:nth-child(2){border-right:0}
+    .about,.two-col{grid-template-columns:1fr}
+    .skills-grid,.brand-cats{grid-template-columns:1fr}
+    .budget-row{grid-template-columns:1fr}
+    .job{grid-template-columns:1fr;gap:14px}
+    .factcard{position:static}
+  }
+  @media(max-width:480px){
+    .stats .grid{grid-template-columns:1fr}
+    .stat{border-right:0}
+    .hero{padding-top:130px}
+  }
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.lang .fill{width:90%!important}</style></noscript>
+</head>
+<body>
+<div class="bg-fx"></div>
+<div class="bg-grid"></div>
+
+<header class="nav" id="nav">
+  <div class="bar">
+    <a href="#home" class="brandmark"><span class="logo-badge">AK</span> Ayush Khandelwal</a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#brands">Brands</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="mailto:workayush1998@gmail.com" class="btn btn-accent">Get in touch</a>
+    </nav>
+    <button class="navtoggle" id="navtoggle" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <span class="eyebrow reveal"><span class="dot"></span> Growth &amp; Influencer Marketing · 7+ Years</span>
+    <h1 class="title reveal d1">Ayush<br><span class="grad">Khandelwal</span></h1>
+    <p class="role reveal d2">Growth Manager at <b>Sunstone</b> — building creator-led growth for <b>Alta</b> &amp; <b>Mirai</b>.</p>
+    <p class="lede reveal d3">A category-agnostic marketer who has run high-scale influencer campaigns across consumer tech, beauty, gaming, fitness and education — turning creator partnerships into real outcomes like admissions, reach and ROI.</p>
+    <div class="hero-cta reveal d4">
+      <a href="Ayush_Khandelwal_CV.pdf" class="btn btn-accent" download>↓ Download CV</a>
+      <a href="#experience" class="btn btn-ghost">View experience</a>
+    </div>
+    <div class="hero-meta reveal d5">
+      <span><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16"/></svg> workayush1998@gmail.com</span>
+      <span><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a14 14 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 6a2 2 0 012-2z"/></svg> +91 8920493368</span>
+      <span><svg viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg> Gurgaon, Haryana</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="grid wrap" style="padding-left:0;padding-right:0">
+    <div class="stat reveal"><div class="num" data-target="7" data-suffix="+"></div><div class="lbl">Years Experience</div></div>
+    <div class="stat reveal d1"><div class="num" data-target="200" data-suffix="+"></div><div class="lbl">Admissions Driven</div></div>
+    <div class="stat reveal d2"><div class="num"><span class="accent">55–60M</span></div><div class="lbl">Monthly Views</div></div>
+    <div class="stat reveal d3"><div class="num" data-prefix="₹" data-target="5" data-suffix=" Cr+"></div><div class="lbl">Budget Managed</div></div>
+    <div class="stat reveal d4"><div class="num" data-target="300" data-suffix="+"></div><div class="lbl">Creators Managed</div></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about">
+      <div class="reveal">
+        <div class="kicker">about</div>
+        <h2>Creator-led growth, across every category.</h2>
+        <p style="margin-top:22px">I'm a <b>Growth &amp; Influencer Marketing professional</b> with <span class="accent">7+ years</span> of experience spanning consumer tech, fitness &amp; nutrition, beauty, lifestyle, gaming and education brands.</p>
+        <p>Currently I lead marketing at <b>Sunstone</b> as a core member of its two School of Technology verticals — <span class="accent">Alta</span> and <span class="accent">Mirai</span> — where I own influencer marketing, social media, and the in-house editing &amp; design teams while managing a <b>₹3 Cr</b> marketing budget.</p>
+        <p>Along the way I've executed campaigns for brands like <b>Realme, boAt, Samsung, MuscleBlaze, Nykaa, Lenskart, CaratLane</b> and <b>Sleepwell</b> — with deep expertise in creator partnerships, negotiations, campaign execution and ROI-driven marketing across YouTube and Instagram.</p>
+      </div>
+      <div class="factcard reveal d2">
+        <h4>At a glance</h4>
+        <div class="factrow"><span>Current role</span><span>Growth Manager</span></div>
+        <div class="factrow"><span>Company</span><span>Sunstone</span></div>
+        <div class="factrow"><span>Brands</span><span>Alta &amp; Mirai</span></div>
+        <div class="factrow"><span>Base</span><span>Gurgaon, India</span></div>
+        <div class="factrow"><span>Focus</span><span>EdTech &amp; Creators</span></div>
+        <div class="factrow"><span>Channels</span><span>YouTube · Instagram</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">capabilities</div>
+      <h2>Core skills</h2>
+      <p>The toolkit I use to take a brand from brief to measurable growth.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill reveal"><div class="ix">01</div><div><h5>Influencer Marketing</h5><p>End-to-end YouTube &amp; Instagram creator campaigns.</p></div></div>
+      <div class="skill reveal d1"><div class="ix">02</div><div><h5>Growth Marketing &amp; Strategy</h5><p>Channel mix, funnels and data-led scaling.</p></div></div>
+      <div class="skill reveal"><div class="ix">03</div><div><h5>Multi-Category Creator Partnerships</h5><p>Macro to micro/nano across every niche.</p></div></div>
+      <div class="skill reveal d1"><div class="ix">04</div><div><h5>Social Media Management</h5><p>Content calendars, approvals &amp; brand voice.</p></div></div>
+      <div class="skill reveal"><div class="ix">05</div><div><h5>Campaign Strategy &amp; Execution</h5><p>From concept and brief to go-live.</p></div></div>
+      <div class="skill reveal d1"><div class="ix">06</div><div><h5>Creative, Design &amp; Editing Leadership</h5><p>Directing in-house design &amp; editing teams.</p></div></div>
+      <div class="skill reveal"><div class="ix">07</div><div><h5>Budget Management &amp; Negotiations</h5><p>Owning crore-scale budgets &amp; creator deals.</p></div></div>
+      <div class="skill reveal d1"><div class="ix">08</div><div><h5>Brand Integrations &amp; Launches</h5><p>Product launches woven into creator content.</p></div></div>
+      <div class="skill reveal"><div class="ix">09</div><div><h5>Performance Tracking &amp; ROI</h5><p>Reporting that ties spend to outcomes.</p></div></div>
+      <div class="skill reveal d1"><div class="ix">10</div><div><h5>Creator Onboarding &amp; Relationships</h5><p>Building &amp; maintaining a deep creator network.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section id="brands">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">track record</div>
+      <h2>Brands I've moved the needle for</h2>
+      <p>Multi-category campaigns across agency and brand-side roles — and the budgets behind them.</p>
+    </div>
+  </div>
+
+  <!-- full-bleed scrolling logo strip -->
+  <div class="marquee-wrap reveal">
+    <div class="marquee">
+      <div class="track" id="trk1">
+        <div class="logo-chip"><span class="mono-sq">R</span><span class="nm">Realme</span></div>
+        <div class="logo-chip"><span class="mono-sq">b</span><span class="nm">boAt</span></div>
+        <div class="logo-chip"><span class="mono-sq">S</span><span class="nm">Samsung</span></div>
+        <div class="logo-chip"><span class="mono-sq">MB</span><span class="nm">MuscleBlaze</span></div>
+        <div class="logo-chip"><span class="mono-sq">N</span><span class="nm">Nykaa</span></div>
+        <div class="logo-chip"><span class="mono-sq">L</span><span class="nm">Lenskart</span></div>
+      </div>
+    </div>
+    <div class="marquee">
+      <div class="track rev" id="trk2">
+        <div class="logo-chip"><span class="mono-sq">C</span><span class="nm">CaratLane</span></div>
+        <div class="logo-chip"><span class="mono-sq">S</span><span class="nm">Sleepwell</span></div>
+        <div class="logo-chip"><span class="mono-sq">SG</span><span class="nm">Samsung Gaming</span></div>
+        <div class="logo-chip"><span class="mono-sq">A</span><span class="nm">Alta</span></div>
+        <div class="logo-chip"><span class="mono-sq">M</span><span class="nm">Mirai</span></div>
+        <div class="logo-chip"><span class="mono-sq">S</span><span class="nm">Sunstone</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <!-- budget handled -->
+    <div class="budget-row reveal">
+      <div class="bcard"><div class="bnum">₹2 Cr</div><div class="blbl">Mirai · Influencer Marketing</div></div>
+      <div class="bcard"><div class="bnum">₹3 Cr</div><div class="blbl">Alta · Growth Marketing</div></div>
+      <div class="bcard lead"><div class="bnum">₹5 Cr+</div><div class="blbl">Total Marketing Budget Managed</div></div>
+    </div>
+
+    <div style="height:46px"></div>
+
+    <div class="brand-cats">
+      <div class="bcat reveal"><div class="ct">Consumer Tech &amp; Electronics</div><div class="pills"><span class="pill">Realme</span><span class="pill">boAt</span><span class="pill">Samsung</span></div></div>
+      <div class="bcat reveal d1"><div class="ct">Gaming &amp; Digital Platforms</div><div class="pills"><span class="pill">Samsung Gaming</span></div></div>
+      <div class="bcat reveal"><div class="ct">Beauty, Lifestyle &amp; D2C</div><div class="pills"><span class="pill">Nykaa</span><span class="pill">CaratLane</span><span class="pill">Lenskart</span></div></div>
+      <div class="bcat reveal d1"><div class="ct">Fitness &amp; Nutrition</div><div class="pills"><span class="pill">MuscleBlaze</span></div></div>
+      <div class="bcat reveal"><div class="ct">Home, Fashion &amp; Retail</div><div class="pills"><span class="pill">Sleepwell</span></div></div>
+      <div class="bcat reveal d1"><div class="ct">Education &amp; EdTech (Brand-side)</div><div class="pills"><span class="pill">Alta</span><span class="pill">Mirai</span><span class="pill">Sunstone</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">experience</div>
+      <h2>Where I've worked</h2>
+    </div>
+    <div class="tl">
+
+      <!-- SUNSTONE -->
+      <div class="job reveal">
+        <div>
+          <div class="when">2025 — Present</div>
+          <div class="co">Sunstone</div>
+          <div class="loc">Gurgaon, India</div>
+          <span class="promo">↑ Promoted from Influencer Marketing Manager (Mirai) to Growth Manager (Alta)</span>
+        </div>
+        <div>
+          <div class="role-block">
+            <div class="rt">Growth Manager <span class="sub">· Alta School of Technology</span></div>
+            <div class="rmeta">Nov 2025 — Present</div>
+            <ul class="pts">
+              <li>Lead growth marketing across Alta's four campuses — <b>Pune, Sonepat, Indore &amp; Jaipur</b> — owning influencer marketing, social media and creative output.</li>
+              <li>Drive end-to-end influencer marketing: creator identification, onboarding, negotiations, briefing and performance tracking across YouTube &amp; Instagram.</li>
+              <li>Lead the social media function — planning and approving all posts and content calendars for a consistent brand voice.</li>
+              <li>Manage and direct the in-house <b>editing &amp; design teams</b>, reviewing scripts, edits and creatives before publishing.</li>
+              <li>Own a <b>₹3 Cr</b> annual marketing budget, tracking campaign performance and ROI to refine content, channel mix and strategy.</li>
+            </ul>
+          </div>
+          <div class="role-block">
+            <div class="rt">Influencer Marketing Manager <span class="sub">· Mirai School of Technology</span></div>
+            <div class="rmeta">May 2025 — Nov 2025</div>
+            <ul class="pts">
+              <li>Handled influencer marketing for Mirai's launch across the <b>Bangalore &amp; Ghaziabad</b> campuses, building creator partnerships aligned with brand goals.</li>
+              <li>Drove <b>200+ admissions</b> and 1,000+ applications through integrated influencer, social and student-outreach campaigns.</li>
+              <li>Managed a <b>₹2 Cr</b> marketing budget and a 7-member cross-functional team, overseeing planning and ROI tracking.</li>
+              <li>Defined brand identity, messaging tone and creative direction; ran competitor benchmarking and market analysis.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- EBULLIENT -->
+      <div class="job reveal">
+        <div>
+          <div class="when">Mar 2024 — Apr 2025</div>
+          <div class="co">Ebullient Gaming India</div>
+          <div class="loc">Samsung Campaigns · Gurgaon</div>
+        </div>
+        <div>
+          <div class="role-block">
+            <div class="rt">Senior Influencer Marketing Specialist</div>
+            <div class="rmeta">Samsung Galaxy · Gaming &amp; Tech Creators</div>
+            <ul class="pts">
+              <li>Drove influencer campaigns for <b>Samsung Galaxy S24 Ultra, S25 Ultra, A35, A56, S24 FE</b> and <b>Galaxy Watch</b>.</li>
+              <li>Managed end-to-end coordination for <b>45+ gaming influencers</b> (out of 300+) during the S25 Ultra campaign.</li>
+              <li>Collaborated with <b>150+ creators</b> during the S24 Ultra campaign, driving strong community engagement.</li>
+              <li>Helped achieve <b>55–60M monthly views</b> across campaigns through effective influencer partnerships.</li>
+              <li>Built and expanded a well-organised gaming influencer database for ongoing campaign planning.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- LYXEL -->
+      <div class="job reveal">
+        <div>
+          <div class="when">Jan 2021 — Feb 2024</div>
+          <div class="co">Lyxel &amp; Flamingo</div>
+          <div class="loc">Gurgaon</div>
+        </div>
+        <div>
+          <div class="role-block">
+            <div class="rt">Influencer Marketing Manager</div>
+            <div class="rmeta">Multi-category agency campaigns</div>
+            <ul class="pts">
+              <li>Developed and oversaw influencer campaigns from concept to execution — product gifting, paid partnerships and collaborative content.</li>
+              <li>Negotiated commercials, briefed requirements and onboarded influencers across categories.</li>
+              <li>Built and maintained a comprehensive multi-category influencer database; managed budgets for maximum ROI.</li>
+              <li>Delivered campaigns for <b>Realme, boAt, Samsung, MuscleBlaze, Nykaa, Lenskart, CaratLane</b> &amp; <b>Sleepwell</b>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- MELOT -->
+      <div class="job reveal">
+        <div>
+          <div class="when">Jan 2019 — Dec 2020</div>
+          <div class="co">Melot Technologies</div>
+          <div class="loc">Trendo &amp; StreamKar</div>
+        </div>
+        <div>
+          <div class="role-block">
+            <div class="rt">Content Operations Specialist</div>
+            <div class="rmeta">Live-streaming growth &amp; content</div>
+            <ul class="pts">
+              <li>Improved in-app user experience and drove growth strategy for live-streaming platforms.</li>
+              <li>Designed campaign &amp; reward programs and managed push notifications and in-app messaging.</li>
+              <li>Leveraged content trends and worked with both paid and unpaid creators on live-stream content planning.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION + LANGUAGES -->
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">background</div>
+      <h2>Education &amp; languages</h2>
+    </div>
+    <div class="two-col">
+      <div class="reveal">
+        <div class="edu-item"><div><h5>M.A., Journalism &amp; Mass Communication</h5><p>Symbiosis School of Distance Learning (SSODL)</p></div><div class="yr">2025</div></div>
+        <div class="edu-item"><div><h5>B.Com</h5><p>Monad University</p></div><div class="yr">2020</div></div>
+        <div class="edu-item"><div><h5>Senior Secondary (12th)</h5><p>Shivaji Inter College</p></div><div class="yr">2016</div></div>
+        <div class="edu-item"><div><h5>Secondary (10th)</h5><p>Shyam Kamal Higher Secondary School</p></div><div class="yr">2014</div></div>
+      </div>
+      <div class="lang-card reveal d1">
+        <h4>Languages</h4>
+        <div class="lang"><div class="top"><span>English</span><span class="mono accent">Fluent</span></div><div class="bar"><div class="fill" data-w="95%"></div></div></div>
+        <div class="lang"><div class="top"><span>Hindi</span><span class="mono accent">Native</span></div><div class="bar"><div class="fill" data-w="100%"></div></div></div>
+        <div class="lang"><div class="top"><span>Bhojpuri</span><span class="mono accent">Native</span></div><div class="bar"><div class="fill" data-w="100%"></div></div></div>
+        <div class="lang"><div class="top"><span>Haryanvi</span><span class="mono accent">Conversational</span></div><div class="bar"><div class="fill" data-w="85%"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker" style="text-align:center">contact</div>
+      <h2>Let's build something <span class="grad">that grows.</span></h2>
+      <p>Open to influencer &amp; growth marketing leadership roles. Let's talk.</p>
+      <div class="contact-row">
+        <a href="mailto:workayush1998@gmail.com" class="ctile"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 7l8 6 8-6"/></svg> workayush1998@gmail.com</a>
+        <a href="tel:+918920493368" class="ctile"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a14 14 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 6a2 2 0 012-2z"/></svg> +91 8920493368</a>
+        <a href="Ayush_Khandelwal_CV.pdf" class="ctile" download><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M8 11l4 4 4-4"/><path d="M5 21h14"/></svg> Download CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brandmark" style="justify-content:center;margin-bottom:10px"><span class="logo-badge">AK</span> Ayush Khandelwal</div>
+    <div class="mono">Growth &amp; Influencer Marketing · Gurgaon, India</div>
+    <div style="margin-top:8px">© <span id="yr"></span> Ayush Khandelwal. Built as a portfolio.</div>
+  </div>
+</footer>
+
+<script>
+  // nav scroll state
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30));
+  // mobile menu
+  const tog=document.getElementById('navtoggle'),links=document.getElementById('navlinks');
+  tog.addEventListener('click',()=>{const o=links.classList.toggle('open');tog.textContent=o?'✕':'☰';});
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');tog.textContent='☰';}));
+  // year
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  // duplicate brand strips for seamless loop
+  document.querySelectorAll('.track').forEach(t=>{t.innerHTML+=t.innerHTML;});
+
+  // reveal + counters + bars
+  const revs=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){
+    revs.forEach(el=>{el.classList.add('in');
+      el.querySelectorAll('.num[data-target]').forEach(n=>n.innerHTML=(n.dataset.prefix||'')+n.dataset.target+(n.dataset.suffix||''));
+      el.querySelectorAll('.fill[data-w]').forEach(f=>f.style.width=f.dataset.w);});
+  } else {
+  const io=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting)return;
+      e.target.classList.add('in');
+      // counters
+      e.target.querySelectorAll?.('.num[data-target]').forEach(runCount);
+      if(e.target.classList.contains('num')&&e.target.dataset.target)runCount(e.target);
+      // language bars
+      e.target.querySelectorAll?.('.fill[data-w]').forEach(f=>f.style.width=f.dataset.w);
+      io.unobserve(e.target);
+    });
+  },{threshold:.18});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  }
+
+  function runCount(el){
+    if(el._done)return;el._done=true;
+    const target=+el.dataset.target,pre=el.dataset.prefix||'',suf=el.dataset.suffix||'';
+    const dur=1300,t0=performance.now();
+    function tick(now){
+      const p=Math.min(1,(now-t0)/dur);
+      const val=Math.round(target*(1-Math.pow(1-p,3)));
+      el.innerHTML=pre+'<span>'+val+'</span>'+suf;
+      if(p<1)requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+</script>
+</body>
+</html>
